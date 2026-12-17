@@ -43,21 +43,14 @@ src/DungeonEscape/
 
 ## ▶️ How to Run
 
-1. Clone the repository:
+Compile and launch the Swing game with JDK 17 or newer from the repository root:
 
-   ```
-   git clone [https://github.com/vignesh28102006/DungeonEscape]
-   ```
+```text
+javac -d out src/DungeonEscape/*.java
+java -cp out DungeonEscape.DungeonEscapeMain
+```
 
-2. Open the project in an IDE like Eclipse or IntelliJ
-
-3. Navigate to:
-
-   ```
-   DungeonEscapeMain.java
-   ```
-
-4. Run the main method to start the game
+The game needs a graphical desktop. You can also import the repository as an Eclipse project and run `DungeonEscapeMain`.
 
 ---
 
